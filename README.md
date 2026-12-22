@@ -23,7 +23,7 @@ Master of Cyber Security graduate (RMIT University), based in Melbourne. Seeking
 ## 💻 Web Projects
 
 * [MediPal](https://github.com/Shreyas993/medipal) – Healthcare portal frontend prototype
-* [currency-converter](https://github.com/Shreyas993/currency-converter) – Currency converter using a live exchange rate API
+* [currency-converter](https://github.com/Shreyas993/Exchange-Rate-Converter) – Currency converter using a live exchange rate API
 
 ---
 
