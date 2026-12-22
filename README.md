@@ -1,16 +1,13 @@
-## Hi there 👋
+# Shreyas Ramkumar
 
-<!--
-**Shreyas993/Shreyas993** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master of Cyber Security graduate (RMIT University), based in Melbourne. Seeking graduate SOC Analyst and Penetration Tester roles.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* [wazuh-siem-homelab](https://github.com/Shreyas993/wazuh-siem-homelab) – Wazuh and Sysmon SIEM lab with MITRE ATT&CK mapped detections
+* [ctf-writeups](https://github.com/Shreyas993/ctf-writeups) – OverTheWire Bandit writeups
+* [real-time-network-traffic-analyzer](https://github.com/Shreyas993/real-time-network-traffic-analyzer) – Python and Scapy packet capture and analysis tool
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/shreyasramkumar1)
